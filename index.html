@@ -9,6 +9,8 @@
   <meta property="og:description" content="A 501(c)(3) nonprofit fiscal sponsor and project incubator that helps civic and technology initiatives scale — at the intersection of urbanism, civic technology, and local government access in Philadelphia.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cpuf.org">
+  <meta property="og:image" content="https://cpuf.org/logo-horizontal.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700;900&display=swap" rel="stylesheet">
@@ -355,6 +357,54 @@
     }
     footer a { color: rgba(255,255,255,0.4); text-decoration: none; }
     footer a:hover { color: var(--white); }
+
+    /* ── ADDED: story, ecosystem, vision, board, join ── */
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    nav { flex-wrap: wrap; justify-content: flex-end; }
+    @media (max-width: 720px) { nav a.sec { display: none; } }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    .label { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--mulberry); margin-bottom: 1.5rem; }
+    .story, .vision, .board { padding: 5rem 2rem; }
+    .story { border-top: 2px solid var(--black); }
+    .story h2, .vision h2, .board h2, .join h2 { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 1.5rem; max-width: 22ch; }
+    .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+    @media (max-width: 720px) { .story-grid { grid-template-columns: 1fr; gap: 2rem; } }
+    .story-text p { font-size: 0.85rem; font-weight: 300; line-height: 1.9; margin-bottom: 1.25rem; }
+    .timeline { list-style: none; border-left: 3px solid var(--mulberry); padding-left: 1.5rem; display: grid; gap: 1.75rem; }
+    .timeline h3 { font-size: 0.8rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 0.35rem; }
+    .timeline p { font-size: 0.75rem; font-weight: 300; line-height: 1.8; color: var(--muted); }
+    .timeline .yr { display: block; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.2em; color: var(--mulberry); margin-bottom: 0.35rem; }
+    .eco-title { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); margin: 3.5rem 0 1.25rem; }
+    .project-card.eco { border-left-color: var(--orange); cursor: default; }
+    .project-card.eco:hover { background: #111; }
+    .project-card.eco .tag { color: var(--orange); }
+    .vision { background: var(--white); border-top: 2px solid var(--black); }
+    .vision h3.horizon { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--mulberry); margin: 2.5rem 0 1rem; }
+    .vision h3.horizon:first-of-type { margin-top: 0; }
+    .dir-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+    .dir { border: 1.5px solid var(--black); border-top-width: 5px; padding: 1.5rem; }
+    .dir.c1 { border-top-color: var(--mulberry); } .dir.c2 { border-top-color: var(--green); }
+    .dir.c3 { border-top-color: var(--gold); } .dir.c4 { border-top-color: var(--terracotta); }
+    .dir h4 { font-size: 0.8rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1.35; margin-bottom: 0.6rem; }
+    .dir p { font-size: 0.72rem; font-weight: 300; line-height: 1.85; color: var(--muted); }
+    .dir a { color: var(--mulberry); }
+    .board { border-top: 2px solid var(--black); }
+    .board-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .dir-grid.two { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 720px) { .board-grid, .dir-grid.two { grid-template-columns: 1fr; } }
+    .board-card { background: #F6F1F4; padding: 1.5rem; border-top: 4px solid var(--mulberry); }
+    .board-card h3 { font-size: 0.95rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+    .board-card .role { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.08em; line-height: 1.6; color: var(--mulberry); margin-bottom: 0.9rem; }
+    .board-card p { font-size: 0.72rem; font-weight: 300; line-height: 1.85; }
+    .join { background: var(--mulberry); color: var(--white); padding: 5rem 2rem; }
+    .join .label { color: var(--yellow); }
+    .join > .wrap > p { font-size: 0.85rem; font-weight: 300; line-height: 1.9; max-width: 58ch; margin-bottom: 2rem; }
+    .join ul { list-style: none; display: grid; gap: 0.9rem; margin-bottom: 2.5rem; max-width: 62ch; }
+    .join li { font-size: 0.8rem; font-weight: 300; line-height: 1.8; padding-left: 1.5rem; position: relative; }
+    .join li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 0.6rem; height: 0.6rem; background: var(--yellow); }
+    .join .hero-cta { background: var(--yellow); color: var(--black); }
+    .join .hero-cta:hover { background: var(--white); }
   </style>
 </head>
 <body>
@@ -362,10 +412,13 @@
   <!-- HEADER -->
   <header>
     <a class="logo-lockup" href="#">
-      <img src="logo-horizontal.png" alt="Center for Philadelphia's Urban Future" height="48">
+      <img src="logo-horizontal.svg" alt="Center for Philadelphia's Urban Future" height="48">
     </a>
     <nav>
-      <a href="mailto:info@cpuf.org">Contact</a>
+      <a class="sec" href="#story">Our Story</a>
+      <a class="sec" href="#projects">Projects</a>
+      <a class="sec" href="#board">Board</a>
+      <a href="https://github.com/phila-urban-future" target="_blank" rel="noopener">GitHub</a>
       <a class="donate" href="https://opencollective.com/cpuf" target="_blank" rel="noopener">Donate</a>
     </nav>
   </header>
@@ -430,7 +483,7 @@
   </section>
 
   <!-- FISCAL SPONSORSHIP -->
-  <section class="fiscal">
+  <section class="fiscal" id="projects">
     <div class="fiscal-inner">
       <p class="fiscal-label">Fiscal Sponsorship</p>
       <h2>Projects we support</h2>
@@ -455,6 +508,96 @@
           <span class="tag">Fiscal Sponsor</span>
         </a>
       </div>
+      <p class="eco-title">Ecosystem partners</p>
+      <div class="projects-grid">
+        <div class="project-card eco">
+          <h3>5th Square Advocacy</h3>
+          <p>Philadelphia's urbanist c4, running issue advocacy and grassroots lobbying campaigns for housing and transportation policy. CPUF's original organizing partner.</p>
+          <span class="tag">Ecosystem</span>
+        </div>
+        <div class="project-card eco">
+          <h3>Transit Forward Philly</h3>
+          <p>Philadelphia's transit advocacy organization, running campaigns for better bus, rail, and active transportation across the region. A natural ecosystem partner, given CPUF's roots in transit advocacy and shared urbanist values.</p>
+          <span class="tag">Ecosystem</span>
+        </div>
+        <div class="project-card eco">
+          <h3>Build Philly Now</h3>
+          <p>A c4 economic development think tank organizing business and labor coalitions for housing, transportation, and energy infrastructure. BPN publishes the BPN News Substack, hosts a biweekly policy lunch speaker series, and maintains BPN Property Intelligence, a property research dashboard that combines parcel records, zoning data, permit history, and ZBA variance records for housing policy professionals, civic organizers, and developers.</p>
+          <span class="tag">Ecosystem</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="wrap">
+      <p class="label">Where We Came From</p>
+      <h2>Infrastructure for a distributed ecosystem.</h2>
+      <div class="story-grid">
+        <div class="story-text">
+          <p>CPUF started in 2019 because national foundations wanted to fund transit advocacy in Philadelphia and no 501(c)(3) was ready to receive the money. A small group associated with 5th Square incorporated CPUF in 2020 to fill that gap.</p>
+          <p>For several years CPUF existed on paper, with no projects of its own. What clarified its purpose was the communities around it. Code for Philly and 5th Square are both volunteer-driven, organized through Slack and in-person meetups, and they keep producing civic projects that stall at the same practical wall: no legal status to apply for grants, no way to accept funds, and no institutional home to give a project credibility.</p>
+          <p>CPUF exists to lower those barriers. We provide 501(c)(3) status, payment infrastructure, and shared data infrastructure for civic projects across the ecosystem.</p>
+        </div>
+        <ol class="timeline">
+          <li><span class="yr">2019</span><h3>Organizing Begins</h3><p>Incorporation activities started to provide a c3 home for Philadelphia transit advocacy funding. CPUF was formally incorporated in 2020.</p></li>
+          <li><span class="yr">2021</span><h3>First Project: Clean &amp; Green Philly</h3><p>A Code for Philly property data dashboard found a fiscal home at CPUF. It became the seed of BPN Property Intelligence.</p></li>
+          <li><span class="yr">2025</span><h3>Code for Philly &amp; Open Data Philly</h3><p>CPUF picked up Code for Philadelphia and Open Data Philly when their fiscal sponsor changed. Chris Alfano joined the board, and CPUF finally had projects to match its mission.</p></li>
+          <li><span class="yr">2026</span><h3>Open Legislative Data</h3><p>CPUF publishes the Philadelphia City Council record since 2000 as open, versioned data on GitHub. The same for the Pennsylvania General Assembly is in development.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISION -->
+  <section class="vision" id="vision">
+    <div class="wrap">
+      <p class="label">Strategic Vision</p>
+      <h2>Where we're going.</h2>
+      <h3 class="horizon">1–2 years</h3>
+      <div class="dir-grid">
+        <div class="dir c1"><h4>Powering Up Open Data Philly for the AI Era</h4><p>ODP grows from a data catalog into an AI-accessible civic data layer, with an MCP server interface and structured queries that let developers, researchers, and civic organizations work with Philadelphia's public datasets programmatically.</p></div>
+        <div class="dir c2"><h4>Building the Fiscal Sponsorship Infrastructure Layer</h4><p>CPUF deepens its role as shared institutional infrastructure for Philadelphia's urbanist and civic tech ecosystem by formalizing sponsorship agreements, expanding the board, and building the capacity to support more projects.</p></div>
+        <div class="dir c3"><h4>Open Legislative Data for Philadelphia and Pennsylvania</h4><p>CPUF publishes the Philadelphia City Council record since 2000, with bills, sponsors, roll calls, and committee hearings as plain-text records anyone can read, cite, and build on. The Council data is <a href="https://github.com/phila-urban-future/phl-council-data" target="_blank" rel="noopener">open on GitHub</a>. The Pennsylvania General Assembly record is in development.</p></div>
+      </div>
+      <h3 class="horizon">2–5 years</h3>
+      <div class="dir-grid two">
+        <div class="dir c1"><h4>Shared Infrastructure Portfolio</h4><p>CPUF runs a small technical team that maintains common infrastructure across Code for Philly, Open Data Philly, and future projects, keeping services running as infrastructure instead of treating each one as a launch.</p></div>
+        <div class="dir c2"><h4>Civic Data LLC</h4><p>CPUF forms a wholly owned LLC to hold and license civic data infrastructure at tiered rates, with revenue flowing back to fund CPUF's charitable mission and contributor compensation.</p></div>
+        <div class="dir c3"><h4>Capacity Building Programs</h4><p>Media training, advocacy training, and professional development for sponsored project leads, plus quarterly convenings that make CPUF a community and not only an administrative home.</p></div>
+        <div class="dir c4"><h4>Regional &amp; National Model</h4><p>CPUF's open-source data tools and its fiscal sponsorship model become a template that other cities can copy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOARD -->
+  <section class="board" id="board">
+    <div class="wrap">
+      <p class="label">Current Board</p>
+      <h2>The people building this.</h2>
+      <div class="board-grid">
+        <div class="board-card"><h3>Jon Geeting</h3><div class="role">President · Director of Policy &amp; Advocacy, Build Philly Now · Co-founder, 5th Square</div><p>Housing and transportation policy organizer. Co-founded BPN in 2023. Former PlanPhilly engagement editor.</p></div>
+        <div class="board-card"><h3>Will Tung</h3><div class="role">Treasurer · Chair, 5th Square Advocacy</div><p>Will chairs 5th Square Advocacy, the city's leading urbanist c4, and has been a key organizer in building Philadelphia's pro-housing and pro-transit movement.</p></div>
+        <div class="board-card"><h3>Chris Alfano</h3><div class="role">Secretary · Founder &amp; CEO, Jarvus · Founder, Code for Philly</div><p>A self-taught web developer and platform engineer, Chris has spent more than a decade in civic and government technology. He founded Code for Philly and is CEO of Jarvus, and brings systems design, business strategy, and deep roots in Philadelphia and national civic tech communities.</p></div>
+        <div class="board-card"><h3>Michelle Lee</h3><div class="role">Board Member · Product Lead, Protocol Labs · Former Co-founder &amp; CEO, Textizen</div><p>A people-centered software maker with deep roots in Philadelphia civic tech. A 2012 Code for America fellow with the City of Philadelphia, Michelle went on to co-found Textizen, a mobile platform that connected 35+ cities with hard-to-reach audiences in public participation, human services, and youth outreach. Granicus acquired it in 2015. She created Google Forms under Google's 20% time policy and now works at Protocol Labs building protocols for the decentralized web.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN THE BOARD -->
+  <section class="join" id="join">
+    <div class="wrap">
+      <p class="label">Join Us</p>
+      <h2>We're growing the board.</h2>
+      <p>CPUF has the institutional structure, the sponsored projects, the data work, and the ecosystem relationships. What we lack is the organizational capacity to do more with them.</p>
+      <ul>
+        <li>Active engagement: biweekly meetings and real involvement in strategic decisions, not a name on a list</li>
+        <li>Relationships with Philadelphia's philanthropic, civic, and government communities</li>
+        <li>Subject matter expertise in civic technology, urban policy, nonprofit governance, data infrastructure, or commercial product development</li>
+        <li>Belief that open, searchable, citable civic data is a public good worth building and sustaining</li>
+      </ul>
+      <a class="hero-cta" href="mailto:info@cpuf.org?subject=CPUF%20board">Get in touch about the board</a>
     </div>
   </section>
 
@@ -473,8 +616,8 @@
 
   <!-- FOOTER -->
   <footer>
-    <span>© 2025 Center for Philadelphia's Urban Future · A program of 5th Square, Inc.</span>
-    <a href="mailto:info@cpuf.org">info@cpuf.org</a>
+    <span>© 2026 Center for Philadelphia's Urban Future · A program of 5th Square, Inc.</span>
+    <span><a href="https://github.com/phila-urban-future" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:info@cpuf.org">info@cpuf.org</a></span>
   </footer>
 
 </body>
